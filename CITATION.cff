@@ -3,6 +3,7 @@ message: "Se usar este código ou os pesos, cite o artigo."
 title: "Visão computacional com drones: detecção e contagem de veículos em tempo de voo"
 type: software
 license: AGPL-3.0
+repository-code: "https://github.com/GEAR-Ifes-Linhares/drone-hdmi-yolo-contagem-veiculos"
 authors:
   - family-names: Lecchi
     given-names: Beatriz Campagnaro
