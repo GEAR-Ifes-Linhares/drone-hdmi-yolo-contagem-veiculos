@@ -94,4 +94,4 @@ Veja [`CITATION.cff`](CITATION.cff) ou use o botão "Cite this repository" do Gi
 
 ## Agradecimentos
 
-Instituto Federal do Espírito Santo (Ifes), Campus Linhares, e grupo GEAR.
+Instituto Federal do Espírito Santo (Ifes), Campus Linhares.
