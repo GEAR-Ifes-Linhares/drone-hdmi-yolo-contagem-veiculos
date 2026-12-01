@@ -1,0 +1,22 @@
+# VisDrone2019-DET apenas com as 8 classes de veículos (rótulos de pedestre e
+# pessoa removidos por src/preparar_visdrone.py). Os 10 nomes são mantidos para
+# preservar a numeração original das classes, como nos pesos publicados.
+#
+# Baseado em ultralytics/cfg/datasets/VisDrone.yaml (Ultralytics 8.3.105, AGPL-3.0).
+
+path: datasets/VisDrone_veiculos
+train: VisDrone2019-DET-train/images  # 6471 imagens
+val: VisDrone2019-DET-val/images      # 548 imagens (24.790 instâncias de veículos)
+test: VisDrone2019-DET-test-dev/images
+
+names:
+  0: pedestrian
+  1: people
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor

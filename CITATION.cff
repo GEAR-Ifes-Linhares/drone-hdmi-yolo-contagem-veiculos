@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Se usar este código ou os pesos, cite o artigo."
+title: "Visão computacional com drones: detecção e contagem de veículos em tempo de voo"
+type: software
+license: AGPL-3.0
+authors:
+  - family-names: Lecchi
+    given-names: Beatriz Campagnaro
+    affiliation: Instituto Federal do Espírito Santo
+  - family-names: Santana
+    given-names: Lucas Vago
+    affiliation: Instituto Federal do Espírito Santo
+    orcid: "https://orcid.org/0000-0001-8533-9975"
+keywords:
+  - drones
+  - YOLO
+  - VisDrone
+  - detecção de veículos
+  - visão computacional
+preferred-citation:
+  type: article
+  title: "Visão computacional com drones: um estudo sobre a integração de tecnologias para detecção e contagem de veículos em tempo de voo"
+  authors:
+    - family-names: Lecchi
+      given-names: Beatriz Campagnaro
+    - family-names: Santana
+      given-names: Lucas Vago
+  journal: "Revista Eletrônica de Iniciação Científica em Computação"
+  notes: "Submetido."

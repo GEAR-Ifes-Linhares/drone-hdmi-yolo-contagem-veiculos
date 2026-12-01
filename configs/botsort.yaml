@@ -1,0 +1,17 @@
+# Cópia, para referência, da configuração padrão do rastreador BoT-SORT no
+# Ultralytics 8.3.105 (ultralytics/cfg/trackers/botsort.yaml, AGPL-3.0).
+# É a configuração usada implicitamente por model.track() quando nenhum
+# argumento `tracker=` é passado, como no programa de detecção.
+
+tracker_type: botsort
+track_high_thresh: 0.25
+track_low_thresh: 0.1
+new_track_thresh: 0.25
+track_buffer: 30
+match_thresh: 0.8
+fuse_score: True
+
+gmc_method: sparseOptFlow  # compensação do movimento da câmera
+proximity_thresh: 0.5
+appearance_thresh: 0.25
+with_reid: False           # reidentificação por aparência desligada

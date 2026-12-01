@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Saídas do Ultralytics e conjunto de dados (baixados localmente)
+runs/
+datasets/
+yolo11n.pt
+
+# Registros de execução
+*.csv
+
+# Vídeos grandes devem ir como anexo de Release, não no repositório
+videos/*.mp4
+videos/*.avi
+videos/*.mov
+!videos/README.md
