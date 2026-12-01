@@ -1,7 +1,18 @@
-# Vídeos dos voos
+# Vídeos dos voos processados
 
-Vídeos gravados nos voos de 14/05/2025 no campus do Ifes Linhares, processados pelas Configurações A e B.
+Trechos dos vídeos gravados nos voos de 14/05/2025 no campus do Ifes Linhares, processados após o voo pelos dois modelos. São os vídeos de onde saíram os cinco quadros comparados no artigo (Tabela 5 e Figura 4).
 
-- Registro em vídeo dos experimentos: https://youtu.be/IcLmZfL8PAU
+Os arquivos não ficam nesta pasta por causa do tamanho (270 MB no total). Eles estão anexados à **[Release v1.0](../../releases/tag/v1.0)**.
 
-Os arquivos de vídeo não ficam no repositório, por causa do tamanho. Eles estão anexados à [Release](../../releases) do projeto.
+| Arquivo | Quadros do artigo | Modelo | Tamanho |
+|---|---|---|---|
+| `Quadro_01_e_02_Conf_A.mp4` | 1 e 2 | Configuração A | 23,8 MB |
+| `Quadro_01_e_02_Conf_B.mp4` | 1 e 2 | Configuração B | 23,7 MB |
+| `Quadro_03_e_04_Conf_A.mp4` | 3 e 4 | Configuração A | 36,8 MB |
+| `Quadro_03_e_04_Conf_B.mp4` | 3 e 4 | Configuração B | 37,1 MB |
+| `Quadro_05_Conf_A.mp4` | 5 | Configuração A | 74,2 MB |
+| `Quadro_05_Conf_B.mp4` | 5 | Configuração B | 74,5 MB |
+
+Cada par A/B foi gerado a partir da **mesma gravação**, então as diferenças entre eles vêm apenas do treino de cada modelo.
+
+Registro em vídeo da operação durante o voo, com a Configuração A: https://youtu.be/IcLmZfL8PAU
