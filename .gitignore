@@ -11,9 +11,3 @@ yolo11n.pt
 
 # Registros de execução
 *.csv
-
-# Vídeos grandes devem ir como anexo de Release, não no repositório
-videos/*.mp4
-videos/*.avi
-videos/*.mov
-!videos/README.md
